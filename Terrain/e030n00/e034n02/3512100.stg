@@ -1,5 +1,5 @@
 OBJECT_BASE 3512100.btg
 OBJECT HUMO.btg
-OBJECT_SHARED Models/Airport/windsock_lit.xml 34.588923 2.510030 1148.2 0.00
-OBJECT_SHARED Models/Airport/windsock_lit.xml 34.600468 2.500150 1134.2 0.00
-OBJECT_SHARED Models/Airport/beacon.xml 34.595358 2.505972 1133.8 0.00
+OBJECT_SHARED Models/Airport/windsock_lit.xml 34.588923 2.510030 1262.5 0.00
+OBJECT_SHARED Models/Airport/windsock_lit.xml 34.600468 2.500150 1270.8 0.00
+OBJECT_SHARED Models/Airport/beacon.xml 34.595358 2.505972 1265.0 0.00

@@ -2,10 +2,6 @@
 <groundnet>
   <version>1</version>
   <parkingList>
-    <Parking index="1" type="ga" name="RS1" lat="N2 14.773036" lon="E32 54.586312" heading="5.20" radius="13" airlineCodes=""/>
-  </parkingList>
-  <TaxiNodes>
-  </TaxiNodes>
-  <TaxiWaySegments>
-  </TaxiWaySegments>
+        <Parking index="0" type="ga" name="RS1" lat="N2 14.773036" lon="E32 54.586312" heading="5.2"  radius="10" airlineCodes="" />
+ </parkingList>
 </groundnet>

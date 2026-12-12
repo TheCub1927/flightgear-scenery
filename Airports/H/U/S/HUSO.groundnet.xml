@@ -2,12 +2,8 @@
 <groundnet>
   <version>1</version>
   <parkingList>
-    <Parking index="1" type="ga" name="03" lat="N1 43.366294" lon="E33 37.189401" heading="41.00" radius="28" airlineCodes=""/>
-    <Parking index="2" type="ga" name="02" lat="N1 43.367807" lon="E33 37.163951" heading="41.00" radius="28" airlineCodes=""/>
-    <Parking index="3" type="ga" name="01" lat="N1 43.370434" lon="E33 37.138751" heading="41.00" radius="28" airlineCodes=""/>
-  </parkingList>
-  <TaxiNodes>
-  </TaxiNodes>
-  <TaxiWaySegments>
-  </TaxiWaySegments>
+        <Parking index="0" type="gate" name="3" lat="N1 43.359743" lon="E33 37.183706" heading="41"  radius="20" airlineCodes="" />
+        <Parking index="1" type="gate" name="2" lat="N1 43.361257" lon="E33 37.158257" heading="41"  radius="20" airlineCodes="" />
+        <Parking index="2" type="gate" name="1" lat="N1 43.363883" lon="E33 37.133057" heading="41"  radius="20" airlineCodes="" />
+ </parkingList>
 </groundnet>
