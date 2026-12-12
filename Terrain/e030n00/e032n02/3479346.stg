@@ -1,0 +1,5 @@
+OBJECT_BASE 3479346.btg
+OBJECT HUGU.btg
+OBJECT_SHARED Models/Airport/windsock.xml 32.274354 2.798971 989.8 0.00
+OBJECT_SHARED Models/Airport/windsock_lit.xml 32.267710 2.818234 983.9 0.00
+OBJECT_SHARED Models/Airport/windsock_lit.xml 32.275916 2.792590 987.4 0.00

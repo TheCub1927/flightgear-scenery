@@ -1,0 +1,4 @@
+OBJECT_BASE 3462901.btg
+OBJECT HUMI.btg
+OBJECT_SHARED Models/Airport/windsock_lit.xml 31.735418 1.748096 808.5 0.00
+OBJECT_SHARED Models/Airport/windsock_lit.xml 31.737269 1.767174 785.9 0.00
