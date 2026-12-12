@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <runway>
+    <threshold>
+      <lon>34.58889100</lon>
+      <lat>2.50946300</lat>
+      <rwy>13</rwy>
+      <hdg-deg>0.0</hdg-deg>
+      <displ-m>0.0</displ-m>
+      <stopw-m>0.0</stopw-m>
+    </threshold>
+    <threshold>
+      <lon>34.60050000</lon>
+      <lat>2.50071700</lat>
+      <rwy>31</rwy>
+      <hdg-deg>0.0</hdg-deg>
+      <displ-m>0.0</displ-m>
+      <stopw-m>0.0</stopw-m>
+    </threshold>
+  </runway>
+</PropertyList>
