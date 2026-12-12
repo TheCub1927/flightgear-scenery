@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<groundnet>
+  <version>1</version>
+  <parkingList>
+    <Parking index="1" type="ga" name="Terminal" lat="S0 33.417200" lon="E30 36.270179" heading="284.60" radius="13" airlineCodes="" pushBackRoute="2"/>
+  </parkingList>
+  <TaxiNodes>
+    <node index="2" lat="S0 33.416899" lon="E30 36.263116" isOnRunway="0" holdPointType="none"/>
+    <node index="3" lat="S0 33.413349" lon="E30 36.263683" isOnRunway="0" holdPointType="none"/>
+    <node index="4" lat="S0 33.209950" lon="E30 35.548357" isOnRunway="0" holdPointType="none"/>
+    <node index="5" lat="S0 33.430223" lon="E30 36.407904" isOnRunway="0" holdPointType="none"/>
+    <node index="6" lat="S0 33.394207" lon="E30 36.267712" isOnRunway="0" holdPointType="none"/>
+  </TaxiNodes>
+  <TaxiWaySegments>
+    <arc begin="1" end="2" isPushBackRoute="1" name="Terminal"/>
+    <arc begin="2" end="1" isPushBackRoute="1" name="Terminal"/>
+    <arc begin="3" end="2" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="2" end="3" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="6" end="3" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="3" end="6" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="5" end="6" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="6" end="5" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="6" end="4" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="4" end="6" isPushBackRoute="0" name="Taxiway"/>
+  </TaxiWaySegments>
+</groundnet>

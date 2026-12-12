@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<groundnet>
+  <version>1</version>
+  <parkingList>
+    <Parking index="1" type="ga" name="03" lat="N1 43.366294" lon="E33 37.189401" heading="41.00" radius="28" airlineCodes=""/>
+    <Parking index="2" type="ga" name="02" lat="N1 43.367807" lon="E33 37.163951" heading="41.00" radius="28" airlineCodes=""/>
+    <Parking index="3" type="ga" name="01" lat="N1 43.370434" lon="E33 37.138751" heading="41.00" radius="28" airlineCodes=""/>
+  </parkingList>
+  <TaxiNodes>
+  </TaxiNodes>
+  <TaxiWaySegments>
+  </TaxiWaySegments>
+</groundnet>

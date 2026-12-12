@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<groundnet>
+  <version>1</version>
+  <parkingList>
+    <Parking index="1" type="ga" name="New Ramp Start 7" lat="N0 29.987087" lon="E33 16.984806" heading="103.24" radius="13" airlineCodes=""/>
+  </parkingList>
+  <TaxiNodes>
+  </TaxiNodes>
+  <TaxiWaySegments>
+  </TaxiWaySegments>
+</groundnet>

@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<groundnet>
+  <version>1</version>
+  <parkingList>
+    <Parking index="1" type="ga" name="Maintenance" lat="N0 27.091160" lon="E33 11.584199" heading="343.60" radius="18" airlineCodes="" pushBackRoute="16"/>
+    <Parking index="2" type="ga" name="Turboprop Stand" lat="N0 27.031939" lon="E33 11.691953" heading="316.70" radius="18" airlineCodes="" pushBackRoute="15"/>
+    <Parking index="3" type="ga" name="GA Stand 3" lat="N0 27.020245" lon="E33 11.709128" heading="18.10" radius="18" airlineCodes="" pushBackRoute="14"/>
+    <Parking index="4" type="ga" name="GA Stand 2" lat="N0 27.045667" lon="E33 11.675569" heading="38.90" radius="13" airlineCodes="" pushBackRoute="15"/>
+    <Parking index="5" type="ga" name="GA Stand 1" lat="N0 27.040300" lon="E33 11.683140" heading="38.90" radius="13" airlineCodes="" pushBackRoute="15"/>
+  </parkingList>
+  <TaxiNodes>
+    <node index="6" lat="N0 27.135700" lon="E33 11.594641" isOnRunway="0" holdPointType="none"/>
+    <node index="7" lat="N0 27.055456" lon="E33 11.686172" isOnRunway="0" holdPointType="none"/>
+    <node index="8" lat="N0 27.037999" lon="E33 11.718997" isOnRunway="0" holdPointType="none"/>
+    <node index="9" lat="N0 26.889547" lon="E33 11.977187" isOnRunway="0" holdPointType="none"/>
+    <node index="10" lat="N0 27.429019" lon="E33 11.252375" isOnRunway="0" holdPointType="none"/>
+    <node index="11" lat="N0 27.160940" lon="E33 11.612579" isOnRunway="0" holdPointType="none"/>
+    <node index="12" lat="N0 27.089117" lon="E33 11.708975" isOnRunway="0" holdPointType="none"/>
+    <node index="13" lat="N0 27.067567" lon="E33 11.737939" isOnRunway="0" holdPointType="none"/>
+    <node index="14" lat="N0 27.030192" lon="E33 11.713244" isOnRunway="0" holdPointType="none"/>
+    <node index="15" lat="N0 27.050653" lon="E33 11.682916" isOnRunway="0" holdPointType="none"/>
+    <node index="16" lat="N0 27.100747" lon="E33 11.570041" isOnRunway="0" holdPointType="none"/>
+  </TaxiNodes>
+  <TaxiWaySegments>
+    <arc begin="1" end="16" isPushBackRoute="1" name="Maintenance"/>
+    <arc begin="16" end="1" isPushBackRoute="1" name="Maintenance"/>
+    <arc begin="2" end="15" isPushBackRoute="1" name="Turboprop Stand"/>
+    <arc begin="15" end="2" isPushBackRoute="1" name="Turboprop Stand"/>
+    <arc begin="3" end="14" isPushBackRoute="1" name="GA Stand 3"/>
+    <arc begin="14" end="3" isPushBackRoute="1" name="GA Stand 3"/>
+    <arc begin="4" end="15" isPushBackRoute="1" name="GA Stand 2"/>
+    <arc begin="15" end="4" isPushBackRoute="1" name="GA Stand 2"/>
+    <arc begin="5" end="15" isPushBackRoute="1" name="GA Stand 1"/>
+    <arc begin="15" end="5" isPushBackRoute="1" name="GA Stand 1"/>
+    <arc begin="11" end="6" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="6" end="11" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="12" end="7" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="7" end="12" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="13" end="8" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="8" end="13" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="10" end="11" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="11" end="10" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="11" end="12" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="12" end="11" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="12" end="13" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="13" end="12" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="13" end="9" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="9" end="13" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="14" end="8" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="8" end="14" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="15" end="14" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="14" end="15" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="7" end="15" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="15" end="7" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="6" end="16" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="16" end="6" isPushBackRoute="0" name="Taxiway"/>
+  </TaxiWaySegments>
+</groundnet>

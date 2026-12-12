@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<groundnet>
+  <version>1</version>
+  <parkingList>
+    <Parking index="1" type="ga" name="Ramp Start 1" lat="N0 12.032839" lon="E32 32.968058" heading="47.39" radius="18" airlineCodes="" pushBackRoute="11"/>
+    <Parking index="2" type="ga" name="Ramp Start 2" lat="N0 11.921108" lon="E32 33.047178" heading="319.68" radius="18" airlineCodes="" pushBackRoute="8"/>
+    <Parking index="3" type="ga" name="Ramp Start 3" lat="N0 11.923518" lon="E32 33.031981" heading="47.39" radius="18" airlineCodes="" pushBackRoute="15"/>
+    <Parking index="4" type="ga" name="Ramp Start 4" lat="N0 11.964629" lon="E32 33.010400" heading="47.39" radius="18" airlineCodes="" pushBackRoute="16"/>
+    <Parking index="5" type="ga" name="Ramp Start 4_2" lat="N0 11.977885" lon="E32 33.005638" heading="47.39" radius="18" airlineCodes="" pushBackRoute="16"/>
+    <Parking index="6" type="ga" name="Ramp Start 5" lat="N0 11.985643" lon="E32 32.999432" heading="47.39" radius="18" airlineCodes="" pushBackRoute="10"/>
+  </parkingList>
+  <TaxiNodes>
+    <node index="7" lat="N0 11.927056" lon="E32 33.064791" isOnRunway="0" holdPointType="none"/>
+    <node index="8" lat="N0 11.925148" lon="E32 33.058948" isOnRunway="0" holdPointType="none"/>
+    <node index="9" lat="N0 11.954843" lon="E32 33.030564" isOnRunway="0" holdPointType="none"/>
+    <node index="10" lat="N0 12.004784" lon="E32 32.991995" isOnRunway="0" holdPointType="none"/>
+    <node index="11" lat="N0 12.012692" lon="E32 32.990521" isOnRunway="0" holdPointType="none"/>
+    <node index="12" lat="N0 11.586670" lon="E32 33.361963" isOnRunway="0" holdPointType="none"/>
+    <node index="13" lat="N0 12.023163" lon="E32 32.998981" isOnRunway="0" holdPointType="none"/>
+    <node index="14" lat="N0 11.933801" lon="E32 33.073288" isOnRunway="0" holdPointType="none"/>
+    <node index="15" lat="N0 11.934397" lon="E32 33.034471" isOnRunway="0" holdPointType="none"/>
+    <node index="16" lat="N0 11.957336" lon="E32 33.013007" isOnRunway="0" holdPointType="none"/>
+  </TaxiNodes>
+  <TaxiWaySegments>
+    <arc begin="1" end="11" isPushBackRoute="1" name="Ramp Start 1"/>
+    <arc begin="11" end="1" isPushBackRoute="1" name="Ramp Start 1"/>
+    <arc begin="2" end="8" isPushBackRoute="1" name="Ramp Start 2"/>
+    <arc begin="8" end="2" isPushBackRoute="1" name="Ramp Start 2"/>
+    <arc begin="3" end="15" isPushBackRoute="1" name="Ramp Start 3"/>
+    <arc begin="15" end="3" isPushBackRoute="1" name="Ramp Start 3"/>
+    <arc begin="4" end="16" isPushBackRoute="1" name="Ramp Start 4"/>
+    <arc begin="16" end="4" isPushBackRoute="1" name="Ramp Start 4"/>
+    <arc begin="5" end="16" isPushBackRoute="1" name="Ramp Start 4_2"/>
+    <arc begin="16" end="5" isPushBackRoute="1" name="Ramp Start 4_2"/>
+    <arc begin="6" end="10" isPushBackRoute="1" name="Ramp Start 5"/>
+    <arc begin="10" end="6" isPushBackRoute="1" name="Ramp Start 5"/>
+    <arc begin="7" end="14" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="14" end="7" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="8" end="7" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="7" end="8" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="9" end="8" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="8" end="9" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="10" end="9" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="9" end="10" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="11" end="10" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="10" end="11" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="13" end="11" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="11" end="13" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="13" end="14" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="14" end="13" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="14" end="12" isPushBackRoute="0" name="Taxiway"/>
+    <arc begin="12" end="14" isPushBackRoute="0" name="Taxiway"/>
+  </TaxiWaySegments>
+</groundnet>
