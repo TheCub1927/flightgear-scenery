@@ -1,0 +1,15 @@
+# details_e030n00_e031n01_3462898
+# do not edit below this line
+# Last Written Tue Dec 15 17:23:25 2026
+#
+OBJECT_STATIC e030n00_e031n01_3462898_details.ac 31.312500 1.812500 0.00 0.0 0.0 0.0 9819.255539955693
+OBJECT_INSTANCED Models/Maritime/Civilian/small-black-yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_small-black-yacht.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/small-red-yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_small-red-yacht.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/wide_red_yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_wide_red_yacht.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/wide_black_yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_wide_black_yacht.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/small-clear-yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_small-clear-yacht.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/red-sailing-boat-20m.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_red-sailing-boat-20m.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/blue-sailing-boat-20m.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_blue-sailing-boat-20m.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/red-sailing-boat-11m.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_red-sailing-boat-11m.txt.gz default 31.312500 1.812500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/wide_clear_yacht.ac e030n00_e031n01_3462898_Models_Maritime_Civilian_wide_clear_yacht.txt.gz default 31.312500 1.812500 0.00
+# END details_e030n00_e031n01_3462898

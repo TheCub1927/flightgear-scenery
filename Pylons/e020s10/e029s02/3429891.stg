@@ -1,0 +1,8 @@
+# pylons_e020s10_e029s02_3429891
+# do not edit below this line
+# Last Written Tue Dec 15 12:43:46 2026
+#
+OBJECT_STATIC e020s10_e029s02_3429891c00.ac 29.392978 -1.981913 0.00 90.0 0.0 0.0 9818.905086963705
+OBJECT_STATIC e020s10_e029s02_3429891c01.ac 29.392979 -1.945739 0.00 90.0 0.0 0.0 9818.905086963705
+OBJECT_INSTANCED Models/Power/Transmission_30m_Steel_Single.ac e020s10_e029s02_3429891_Models_Power_Transmission_30m_Steel_Single.txt.gz default 29.437500 -1.937500 0.00
+# END pylons_e020s10_e029s02_3429891

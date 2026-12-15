@@ -1,6 +1,6 @@
 # Uganda Custom Scenery for FlightGear (WS2.0 / 2024.1+)
 
-Custom-built **World Scenery 2.0 (WS2.0)** terrain, airport layouts, startup parking stands, and AI ground networks covering the entire Uganda for **FlightGear 2024.1+**.
+My goal is to create terrain, airport layouts, startup parking stands, and AI ground networks covering the entire Uganda for **FlightGear 2024.1+**.
 
 ## Included Airports with Ground Networks
 
@@ -33,10 +33,19 @@ Custom-built **World Scenery 2.0 (WS2.0)** terrain, airport layouts, startup par
 3. Go to **Add-ons** → **Additional Scenery Folders**.
 4. Click **+** and select the root `flightgear-scenery` folder (the directory containing `Terrain/`, `NavData/`, and `Airports/`).
 5. *(Optional)* Enable **Download scenery automatically (TerraSync)** in **Settings** if you want FlightGear to stream standard OSM buildings and roads over top of this custom terrain.
-6. Go to **Location**, search **HUEN** (or any Ugandan ICAO code above), pick a gate or ramp from the **Parking** dropdown, and click **Fly!**
 
 ### For terminal lovers
 1. **Clone** the repository and add it to your `--fg-scenery` option
 ```bash
 git clone https:/github.com/TheCub1927/flightgear-scenery
 ```
+
+## Credits
+Some airports(e.g. Entebbe Intl, Soroti, Gulu airports etc.) were edited in WED whereas others were imported from X-Plane Scenery gateway. (I'll try to properly downgrade them from version 1200 which is currently not supported by the genapts tool)
+Scenery and terrain for the whole of Uganda was built with terragear.
+The groundnets were generated using (d-laser-fgtools)[https://github.com/mherweg/d-laser-fgtools]
+I tried to add OSM scenery with (osm2city)[https://gitlab.com/osm2city/osm2city/] but it takes way too much time so I had to cut it short. Some tiles have been lucky to be run and you'll see some OSM scenery there but many are still bare.
+
+## Todo
+
+I'm not skilled at designing 3d models so most, if not all, airports are simply pavement and taxi lines with no buildings. If you have some time to spare, please consider contributing by populating some of the airports you can.

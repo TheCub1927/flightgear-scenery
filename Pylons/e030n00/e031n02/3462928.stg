@@ -1,0 +1,7 @@
+# pylons_e030n00_e031n02_3462928
+# do not edit below this line
+# Last Written Tue Dec 15 17:43:27 2026
+#
+OBJECT_INSTANCED Models/Communications/cell-monopole3-75m.ac e030n00_e031n02_3462928_Models_Communications_cell-monopole3-75m.txt.gz default 31.062500 2.312500 0.00
+OBJECT_INSTANCED Models/Communications/cell-monopole1-75m.ac e030n00_e031n02_3462928_Models_Communications_cell-monopole1-75m.txt.gz default 31.062500 2.312500 0.00
+# END pylons_e030n00_e031n02_3462928

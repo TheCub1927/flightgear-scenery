@@ -1,0 +1,7 @@
+# pylons_e030n00_e030n00_3446449
+# do not edit below this line
+# Last Written Tue Dec 15 15:40:39 2026
+#
+OBJECT_INSTANCED Models/Industrial/KOFF_Tank_20M.ac e030n00_e030n00_3446449_Models_Industrial_KOFF_Tank_20M.txt.gz default 30.187500 0.812500 0.00
+OBJECT_INSTANCED Models/Communications/cell-monopole3-75m.ac e030n00_e030n00_3446449_Models_Communications_cell-monopole3-75m.txt.gz default 30.187500 0.812500 0.00
+# END pylons_e030n00_e030n00_3446449

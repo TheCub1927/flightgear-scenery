@@ -1,0 +1,7 @@
+# osm2city_e020s10_e029s02_3429921
+# do not edit below this line
+# Last Written Tue Dec 15 12:30:51 2026
+#
+BUILDING_LIST e020s10_e029s02_3429921_buildings_shader.txt.gz OSMBuildings 29.187500 -1.437500 0.00
+OBJECT_BUILDING_MESH_ROUGH e020s10_e029s02_3429921bf_all.ac 29.187500 -1.437500 0.00 0.0 0.0 0.0 9820.166815369119
+# END osm2city_e020s10_e029s02_3429921

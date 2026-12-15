@@ -1,0 +1,9 @@
+# pylons_e020s10_e029s01_3430009
+# do not edit below this line
+# Last Written Tue Dec 15 13:48:51 2026
+#
+OBJECT_STATIC e020s10_e029s01_3430009c11.ac 29.178899 -0.070738 0.00 90.0 0.0 0.0 9821.709295020382
+OBJECT_STATIC e020s10_e029s01_3430009c21.ac 29.214832 -0.070738 0.00 90.0 0.0 0.0 9821.709295020382
+OBJECT_INSTANCED Models/Power/generic_pylon_50m.ac e020s10_e029s01_3430009_Models_Power_generic_pylon_50m.txt.gz default 29.187500 -0.062500 0.00
+OBJECT_INSTANCED Models/Communications/cell-monopole3-75m.ac e020s10_e029s01_3430009_Models_Communications_cell-monopole3-75m.txt.gz default 29.187500 -0.062500 0.00
+# END pylons_e020s10_e029s01_3430009

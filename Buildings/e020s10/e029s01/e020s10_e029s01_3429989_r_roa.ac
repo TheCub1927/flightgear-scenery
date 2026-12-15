@@ -1,0 +1,33 @@
+AC3Db
+MATERIAL "unlit" rgb 0.000 0.000 0.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+MATERIAL "lit" rgb 1.000 1.000 1.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+MATERIAL "cable" rgb 0.300 0.300 0.300 amb 0.300 0.300 0.300 emis 0 0 0 spec 0.0 0.0 0.0 shi 100 trans 0
+MATERIAL "facade" rgb 1.000 1.000 1.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+OBJECT world
+kids 1
+OBJECT poly
+name "all_roofs"
+texture "Textures/osm2city/atlas_facades.png"
+numvert 8
+6903.61 914.255 5945.95
+6895.06 914.255 5952.28
+6899.62 914.255 5958.52
+6908.17 914.255 5952.18
+6903.61 914.255 5945.95
+6895.06 914.255 5952.28
+6899.62 914.255 5958.52
+6908.17 914.255 5952.18
+numsurf 2
+SURF 0
+mat 3
+refs 3
+7 7.406e-06 0.9219
+5 0.001541 0.9219
+6 0.001548 0.9219
+SURF 0
+mat 3
+refs 3
+7 7.406e-06 0.9219
+4 0 0.9219
+5 0.001541 0.9219
+kids 0

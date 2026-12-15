@@ -1,0 +1,59 @@
+AC3Db
+MATERIAL "unlit" rgb 0.000 0.000 0.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+MATERIAL "lit" rgb 1.000 1.000 1.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+MATERIAL "cable" rgb 0.300 0.300 0.300 amb 0.300 0.300 0.300 emis 0 0 0 spec 0.0 0.0 0.0 shi 100 trans 0
+MATERIAL "facade" rgb 1.000 1.000 1.000 amb 1.000 1.000 1.000 emis 0 0 0 spec 0.0 0.0 0.0 shi 0 trans 0
+OBJECT world
+kids 1
+OBJECT poly
+name "details"
+texture "Textures/Terrain/asphalt.png"
+numvert 10
+1997.31 912.611 983.96
+1997.89 912.719 985.873
+2003.74 912.608 984.092
+2003.16 912.61 982.179
+1997.31 912.611 983.96
+1997.31 910.611 983.96
+1997.89 910.719 985.873
+2003.74 910.608 984.092
+2003.16 910.61 982.179
+1997.31 910.611 983.96
+numsurf 5
+SURF 0
+mat 3
+refs 5
+0 1 1
+1 0.5 0.5
+2 0.3333 0.3333
+3 0.25 0.25
+4 0.2 0.2
+SURF 0
+mat 3
+refs 4
+1 1 0
+0 0 0
+5 0 1
+6 1 1
+SURF 0
+mat 3
+refs 4
+2 1 0
+1 0 0
+6 0 1
+7 1 1
+SURF 0
+mat 3
+refs 4
+3 1 0
+2 0 0
+7 0 1
+8 1 1
+SURF 0
+mat 3
+refs 4
+4 1 0
+3 0 0
+8 0 1
+9 1 1
+kids 0

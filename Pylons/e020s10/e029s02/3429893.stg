@@ -1,0 +1,8 @@
+# pylons_e020s10_e029s02_3429893
+# do not edit below this line
+# Last Written Tue Dec 15 12:59:49 2026
+#
+OBJECT_STATIC e020s10_e029s02_3429893c00.ac 29.642978 -1.981913 0.00 90.0 0.0 0.0 9818.905086963456
+OBJECT_INSTANCED Models/Power/generic_pylon_50m.ac e020s10_e029s02_3429893_Models_Power_generic_pylon_50m.txt.gz default 29.687500 -1.937500 0.00
+OBJECT_INSTANCED Models/Power/generic_pylon_25m.ac e020s10_e029s02_3429893_Models_Power_generic_pylon_25m.txt.gz default 29.687500 -1.937500 0.00
+# END pylons_e020s10_e029s02_3429893

@@ -1,0 +1,9 @@
+# details_e030n00_e031n01_3462880
+# do not edit below this line
+# Last Written Tue Dec 15 17:12:49 2026
+#
+OBJECT_STATIC e030n00_e031n01_3462880_details.ac 31.062500 1.562500 0.00 0.0 0.0 0.0 9819.886407913891
+OBJECT_INSTANCED Models/Maritime/Civilian/MediumFerry.ac e030n00_e031n01_3462880_Models_Maritime_Civilian_MediumFerry.txt.gz default 31.062500 1.562500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/wide_red_yacht.ac e030n00_e031n01_3462880_Models_Maritime_Civilian_wide_red_yacht.txt.gz default 31.062500 1.562500 0.00
+OBJECT_INSTANCED Models/Maritime/Civilian/wide_black_yacht.ac e030n00_e031n01_3462880_Models_Maritime_Civilian_wide_black_yacht.txt.gz default 31.062500 1.562500 0.00
+# END details_e030n00_e031n01_3462880
