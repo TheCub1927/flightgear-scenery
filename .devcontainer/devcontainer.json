@@ -1,0 +1,11 @@
+{
+  "name": "FlightGear OSM2CITY Generator",
+  "image": "vanosten/o2c_container:ws2",
+
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "features": {}
+}
